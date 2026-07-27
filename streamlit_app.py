@@ -1,3 +1,9 @@
+import pathlib
+import platform
+
+if platform.system() != "Windows":
+    pathlib.WindowsPath = pathlib.PosixPath
+
 from fastai.vision.all import *
 import streamlit as st
 from PIL import Image
@@ -9,11 +15,9 @@ st.set_page_config(
     layout="centered"
 )
 
-
 @st.cache_resource
 def load_model():
     return load_learner("waste_classifier18.pkl")
-
 
 learn = load_model()
 
