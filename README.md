@@ -119,7 +119,7 @@ if platform.system() != "Windows":
     pathlib.WindowsPath = pathlib.PosixPath
 
 
-## 🙏 Acknowledgments
+##  Acknowledgments
 
 - [TrashNet dataset](https://www.kaggle.com/datasets/feyzazkefe/trashnet) creators
 - [fast.ai](https://www.fast.ai/) for the deep learning library
